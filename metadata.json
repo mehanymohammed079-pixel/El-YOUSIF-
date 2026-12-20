@@ -1,0 +1,6 @@
+{
+  "name": "El Yousif",
+  "description": "تطبيق شركة El Yousif لحلول الطاقة المستمرة (Uninterruptible Energy) — عرض الأسعار وأرقام التواصل المباشر عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
